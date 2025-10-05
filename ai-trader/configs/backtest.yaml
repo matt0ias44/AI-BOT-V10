@@ -1,0 +1,15 @@
+period:
+  start: "2022-01-01"
+  end: "2025-01-01"
+
+costs:
+  commission: 0.0004    # 0.04%
+  slippage: 0.0002      # 0.02%
+  funding: true
+
+metrics:
+  - sharpe
+  - sortino
+  - max_drawdown
+  - hit_rate
+  - pnl

@@ -1,0 +1,19 @@
+models:
+  event2return:
+    type: transformer
+    pretrained: finbert
+    learning_rate: 3e-5
+    epochs: 10
+    batch_size: 64
+
+  nowcast_seq:
+    type: temporal_transformer
+    layers: 4
+    hidden_dim: 256
+    dropout: 0.1
+    epochs: 20
+
+  gnn_spillover:
+    type: graph_attention
+    layers: 3
+    hidden_dim: 128

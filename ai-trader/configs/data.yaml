@@ -1,0 +1,20 @@
+market_data:
+  sources:
+    - name: binance
+      symbols: [BTCUSDT, ETHUSDT]
+      intervals: [1m, 5m, 1h]
+    - name: yahoo
+      symbols: [AAPL, NVDA, DAX, CAC40]
+      intervals: [1m, 5m, 1h, 1d]
+
+news_data:
+  sources:
+    - name: cryptopanic
+      type: rss
+    - name: bloomberg
+      type: api
+    - name: reuters
+      type: scraper
+  storage:
+    raw: "s3://ai-trader/raw/news/"
+    clean: "s3://ai-trader/clean/news/"

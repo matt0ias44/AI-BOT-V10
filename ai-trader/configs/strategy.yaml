@@ -1,0 +1,12 @@
+trade_threshold: 0.6
+max_leverage: 2.0
+vol_target_annual: 0.12
+
+sizing:
+  method: volatility_target
+  kelly_fraction: 0.3
+
+risk_limits:
+  max_intraday_drawdown: -0.03
+  max_daily_drawdown: -0.05
+  data_stale_seconds: 10

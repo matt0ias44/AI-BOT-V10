@@ -1,0 +1,24 @@
+horizons: [60, 300, 1800, 7200, 86400]  # 1m, 5m, 30m, 2h, 1d
+
+windows:
+  - 5
+  - 20
+  - 60
+  - 240
+
+technical_features:
+  - returns
+  - volatility
+  - rsi
+  - orderbook_imbalance
+
+nlp_features:
+  - sentiment
+  - event_type
+  - novelty
+  - source_reliability
+
+graph_features:
+  - centrality
+  - pagerank
+  - shock_diffusion
